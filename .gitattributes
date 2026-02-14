@@ -1,0 +1,4 @@
+*.cs text eol=crlf
+*.xaml text eol=crlf
+*.config text eol=crlf
+*.txt text eol=crlf
